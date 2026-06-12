@@ -1,0 +1,13 @@
+// prettier-ignore
+node_modules/
+.next/
+out/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.env.local
+.env.*.local
